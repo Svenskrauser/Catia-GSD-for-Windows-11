@@ -16,6 +16,21 @@ Você pode instalar a dependência necessária executando:
 pip install pywin32
 ```
 
+## 🐍 Como instalar o Python (Windows)
+
+Se você ainda não possui o Python instalado, siga os passos abaixo para preparar o seu ambiente:
+
+1. Acesse o site oficial do Python: [python.org/downloads](https://www.python.org/downloads/).
+2. Clique no botão amarelo para baixar a versão mais recente para Windows.
+3. Abra o arquivo executável (`.exe`) que foi baixado.
+4. **Passo crucial:** Na primeira tela do instalador, certifique-se de **marcar a caixa de seleção "Add python.exe to PATH"** (Adicionar Python ao PATH). Isso é fundamental para que o script funcione pelo Prompt de Comando.
+5. Clique em **"Install Now"** (Instalar Agora) e aguarde o fim do processo.
+6. Para confirmar se a instalação foi um sucesso, abra o Prompt de Comando (CMD) ou PowerShell e digite:
+   ```bash
+   python --version
+   ```
+   *Se a versão do Python aparecer na tela, seu ambiente está pronto!*
+
 ## 🚀 Como usar
 
 O script é executado via linha de comando (Prompt de Comando, PowerShell ou terminal da sua IDE). Ele exige dois argumentos: o caminho para o arquivo de dados e o modo de operação.
